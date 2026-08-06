@@ -23,6 +23,8 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 try:
     import jwt
     import requests
+import utils.transport
+import utils.session
 except ImportError:
     print("Missing deps. Run: pip install PyJWT cryptography requests")
     sys.exit(1)
